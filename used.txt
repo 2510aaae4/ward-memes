@@ -1,3 +1,1 @@
-# One line per printed sheet: date<TAB>picture. A name listed here is never taken again.
-2026-11-29	001.png
-2026-11-29	002.png
+# One line per printed sheet: date	picture. A name listed here is never taken again.
